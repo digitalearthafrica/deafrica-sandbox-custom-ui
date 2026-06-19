@@ -534,6 +534,11 @@ const SignUp = ({ cfg }) => {
               <p>
                 <a href="#" className="resend-link" onClick={handleResendCode}>Didn't receive a code? Resend</a>
               </p>
+
+              <p>
+                Users with phone numbers from <span style="color: red; font-weight: bold;">China, Turkey, the United States, the United Kingdom, Zambia, and Burundi</span> will be able to sign up just like other users. However, due to technical issues, they will NOT be able to proceed with the SMS verification step. Nonetheless, you are required to <span style="color: red; font-weight: bold;">email <a href="mailto:helpdesk@digitalearthafrica.org">helpdesk@digitalearthafrica.org</a> to have your submitted sign-up details approved </span> by our technical team.
+              </p>
+              
             </div>
             {error && (
               <p className="error-message" aria-live="polite">
